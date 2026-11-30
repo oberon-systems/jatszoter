@@ -137,7 +137,7 @@ repos:
         pass_filenames: false
 
   - repo: https://github.com/jackdewinter/pymarkdown
-    rev: v0.9.41
+    rev: v0.9.42
     hooks:
       - id: pymarkdown
 

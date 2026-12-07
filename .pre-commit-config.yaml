@@ -65,13 +65,13 @@ repos:
           - alembic==1.20.1
           - cryptography==50.0.2
           - fakeredis==2.40.0
-          - fastapi==0.163.1
+          - fastapi==0.165.0
           - httpx==0.28.1
           - httpx-ws==0.10.0
           - Jinja2==3.1.6
           - jsonschema==4.26.0
           - mkdocs==1.6.1
-          - pydantic==2.14.3
+          - pydantic==2.14.4
           - pydantic-settings==2.16.3
           - pytest==9.2.0
           - python-statemachine==3.2.2

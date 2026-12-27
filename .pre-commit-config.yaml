@@ -48,7 +48,7 @@ repos:
         args: [--fix]
 
   - repo: https://github.com/psf/black-pre-commit-mirror
-    rev: 26.10.1
+    rev: 26.12.0
     hooks:
       - id: black
 
@@ -64,15 +64,15 @@ repos:
         additional_dependencies:
           - alembic==1.20.1
           - cryptography==50.0.2
-          - fakeredis==2.40.0
-          - fastapi==0.165.0
-          - httpx==0.28.1
+          - fakeredis==2.41.0
+          - fastapi==0.165.2
+          - httpx==0.29.0
           - httpx-ws==0.10.0
           - Jinja2==3.1.6
           - jsonschema==4.26.0
           - mkdocs==1.6.1
           - pydantic==2.14.4
-          - pydantic-settings==2.16.3
+          - pydantic-settings==2.16.4
           - pytest==9.2.0
           - python-statemachine==3.2.2
           - sqlmodel==0.0.50
@@ -112,7 +112,7 @@ repos:
         pass_filenames: true
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-jsonschema
         name: scenario schema

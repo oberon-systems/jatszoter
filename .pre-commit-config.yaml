@@ -65,7 +65,7 @@ repos:
           - alembic==1.20.1
           - cryptography==50.0.2
           - fakeredis==2.41.0
-          - fastapi==0.165.2
+          - fastapi==0.168.0
           - httpx==0.29.0
           - httpx-ws==0.10.0
           - Jinja2==3.1.6
